@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contact</title>
+</head>
+<body>
+     <header>
+      <h1>Ezechiel Kipré</h1>
+      <nav>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="ma-ville.html">Ma ville</a></li>
+            <li><a href="plats.html">Mes plats</a></li>
+            <li><a href="contact.html">Me contacter</a></li>
+        </ul>
+      </nav>
+     </header>
+     <main>
+        <section>
+            <h2>Ecris moi</h2>
+            <form action="">
+                <div>
+                    <label for="nom">nom</label>
+                    <input type="text" id="nom" name="nom" required>
+                </div>
+                <div>
+                    <label for="email">email</label>
+                    <input type="email" id="email" name="email"required>
+                </div>
+                <div>
+                    <label for="date">la date à laquelle tu veux qu'on se voie</label>
+                    <input type="date" id="date" name="date">
+                </div>
+                <div>
+                    <label for="numero">ton numero</label>
+                    <input type="number" id="numero" name="numero">
+                </div>
+                <div>
+                    <label for="sujet">Le sujet de ton message</label>
+                    <select name="sujet" id="sujet">
+                        <option value="">Choisis un sujet</option>
+                        <option value="question">Une question</option>
+                        <option value="projet">Un projet ensemble</option>
+                        <option value="autre">Autre chose</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="message">Ton message</label>
+                    <textarea name="message" id="message" rows="5"></textarea>
+                </div>
+                <button>Envoyer</button>
+            </form>
+        </section>
+     </main>
+     <footer>
+        <p>Ezéchiel Kipré</p>
+     </footer>
+</body>
+</html>
