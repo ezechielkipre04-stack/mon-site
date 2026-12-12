@@ -1,0 +1,27 @@
+body{
+background-color: #f6f7f5;    
+font-size: 18px;
+line-height: 1.6;
+}
+h1{
+color:  #1b6b45;
+}
+h2{
+    color:  #1b6b45;
+    font-size: 40px;
+}
+a{
+    color: #8C6842;
+    font-weight: 700;
+}
+footer{
+    text-align: center;
+}
+.into{
+    font-size: 22px;
+}
+/*plat*/
+.prix{
+    font-weight: 700;
+    color: #B89B5C;
+}
